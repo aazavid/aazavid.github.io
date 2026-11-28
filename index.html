@@ -2,14 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Anton Zavidonov — Engineering Lead and product builder in Sofia. 10+ years in C++ and embedded systems, team leadership, and shipping own products.">
     <meta name="author" content="Anton Zavidonov">
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="alternate" hreflang="en" href="/">
-    <link rel="alternate" hreflang="ru" href="/ru/">
-    <link rel="alternate" hreflang="x-default" href="/">
+    <link rel="alternate" hreflang="en" href="https://aazavid.github.io/">
+    <link rel="alternate" hreflang="ru" href="https://aazavid.github.io/ru/">
+    <link rel="alternate" hreflang="x-default" href="https://aazavid.github.io/">
+    <link rel="canonical" href="https://aazavid.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Anton Zavidonov — Engineering Lead &amp; Product Builder">
+    <meta property="og:description" content="Anton Zavidonov — Engineering Lead and product builder in Sofia. 10+ years in C++ and embedded systems, team leadership, and shipping own products.">
+    <meta property="og:url" content="https://aazavid.github.io/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:image" content="https://aazavid.github.io/img/foto_high.jpg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:image:alt" content="Portrait of Anton Zavidonov">
+    <meta name="twitter:card" content="summary">
     <title>Anton Zavidonov — Engineering Lead &amp; Product Builder</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,38 +31,11 @@
     <link href="css/blog.css" rel="stylesheet">
     <link href="css/font-Awesome/css/font-awesome.min.css" rel="stylesheet">
 
-    <!-- Yandex.Metrika counter -->
-    <script type="text/javascript">
-      (function (d, w, c) {
-        (w[c] = w[c] || []).push(function () {
-          try {
-            w.yaCounter47238132 = new Ya.Metrika({
-              id: 47238132,
-              clickmap: true,
-              trackLinks: true,
-              accurateTrackBounce: true,
-              webvisor: true
-            });
-          } catch (e) {}
-        });
-        var n = d.getElementsByTagName("script")[0],
-          s = d.createElement("script"),
-          f = function () { n.parentNode.insertBefore(s, n); };
-        s.type = "text/javascript";
-        s.async = true;
-        s.src = "https://mc.yandex.ru/metrika/watch.js";
-        if (w.opera == "[object Opera]") {
-          d.addEventListener("DOMContentLoaded", f, false);
-        } else {
-          f();
-        }
-      })(document, window, "yandex_metrika_callbacks");
-    </script>
-    <noscript><div><img src="https://mc.yandex.ru/watch/47238132" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-    <!-- /Yandex.Metrika counter -->
+    <script src="js/analytics.js" defer></script>
   </head>
 
   <body>
+    <noscript><div><img src="https://mc.yandex.ru/watch/47238132" style="position:absolute; left:-9999px;" width="1" height="1" alt=""></div></noscript>
     <a class="skip-link" href="#content">Skip to content</a>
 
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
@@ -68,9 +52,9 @@
             <li class="nav-item"><a class="nav-link" href="#writing">Writing</a></li>
             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
             <li class="nav-item">
-              <div class="lang-switch" aria-label="Language">
+              <div class="lang-switch" role="group" aria-label="Language">
                 <span class="lang-option is-active" aria-current="page">EN</span>
-                <a class="lang-option" href="ru/index.html" hreflang="ru" lang="ru">RU</a>
+                <a class="lang-option" href="/ru/" hreflang="ru" lang="ru">RU</a>
               </div>
             </li>
           </ul>
@@ -78,15 +62,15 @@
       </div>
     </nav>
 
-    <main class="container site-main" id="content">
+    <main class="container site-main" id="content" tabindex="-1">
       <header class="hero" id="top">
         <div class="hero-copy">
           <p class="hero-kicker">Sofia, Bulgaria</p>
           <h1 class="hero-name">Anton Zavidonov</h1>
           <p class="hero-role">Engineering Lead · Product Builder</p>
           <p class="hero-lead">
-            Engineering lead with 10+ years of hands-on development, including C++ and embedded systems, and experience managing engineering teams.
-            I build my own products from framing the problem through implementation—owning architecture, delivery, and product trade-offs along the way.
+            I have 10+ years of professional C++ experience across embedded Linux, automotive systems, and device software.
+            I lead engineering work, coordinate across teams, and build independent products from architecture and implementation through testing and release.
           </p>
           <div class="hero-actions">
             <a class="btn-primary-cta" href="#featured">View projects</a>
@@ -99,7 +83,7 @@
           </div>
         </div>
         <div class="hero-photo">
-          <img src="img/foto_high.jpg" alt="Portrait of Anton Zavidonov" width="1024" height="1024">
+          <img src="img/foto_high.jpg" alt="Portrait of Anton Zavidonov" width="1024" height="1024" fetchpriority="high" decoding="async">
         </div>
       </header>
 
@@ -113,12 +97,11 @@
               <span class="tag">MVP shipped</span>
             </p>
             <p>
-              An AI service for finding interesting places for road trips and weekend getaways.
-              Planning a car trip usually means jumping between maps, reviews, and scattered lists—without a clear sense of which stops are actually worth the detour for a given route and timeframe.
+              An AI-assisted travel planning service for discovering places, collecting them in shared lists, and building day-by-day itineraries.
             </p>
             <p>
-              As co-founder I help frame the problem, define the MVP, develop the web product, plan iterations, and adjust based on feedback after release.
-              Status: MVP shipped. Stack: Next.js, Supabase (PostgreSQL and Auth), Vercel.
+              As co-founder, I help define the MVP, develop the web product, and plan improvements based on feedback.
+              Stack: Next.js, Supabase (PostgreSQL and Auth), Vercel.
             </p>
             <a class="btn-primary-cta" href="https://waystotravel.live/" target="_blank" rel="noopener noreferrer">Visit website</a>
           </article>
@@ -130,16 +113,21 @@
               <span class="tag">Prototype / technical validation</span>
             </p>
             <p>
-              My iOS project for more intentional phone use.
-              Opening an app is often automatic—a habit rather than a choice.
-              The idea is a short pause before the familiar open, so you can notice the automatic action and consciously decide whether to continue.
+              An iOS prototype for more intentional phone use: a short pause before opening an app to help decide whether to continue.
             </p>
             <p>
-              My contribution covers the product hypothesis, PRD, user scenarios, and prototype development.
-              Status: Prototype / technical validation. This is early technical and product exploration; the app is not released and is not in the App Store.
+              My work covers the product hypothesis, requirements, user scenarios, and prototype development.
+              Technical validation is ongoing; the app has not been released on the App Store.
             </p>
           </article>
         </div>
+      </section>
+
+      <section class="section" id="open-source" aria-labelledby="open-source-title">
+        <h2 class="section-title" id="open-source-title">Open Source Contributions</h2>
+        <p>I actively contribute to open-source C++ projects, including Eclipse Paho MQTT and POCO C++ Libraries.</p>
+        <p>My contributions focus on reliability, bug fixes, regression testing, and cross-platform behavior.</p>
+        <a href="https://github.com/aazavid" target="_blank" rel="noopener noreferrer">Explore my contributions on GitHub</a>
       </section>
 
       <section class="section" id="experience" aria-labelledby="experience-title">
@@ -241,13 +229,9 @@
         </article>
 
         <details class="disclosure">
-          <summary>Other projects</summary>
+          <summary>Personal embedded projects</summary>
           <ul class="compact-list">
-            <li><a href="https://github.com/aazavid/CyclicBuffer" target="_blank" rel="noopener noreferrer">CyclicBuffer</a></li>
-            <li><a href="https://github.com/aazavid/LittleJSON" target="_blank" rel="noopener noreferrer">LittleJSON</a></li>
             <li><a href="https://github.com/aazavid/Meteo" target="_blank" rel="noopener noreferrer">Home weather station</a> · <a href="https://github.com/aazavid/Wi-Fi-termometr-ESP-Nextion-Servo-" target="_blank" rel="noopener noreferrer">Wi-Fi thermometer</a></li>
-            <li><a href="https://github.com/aazavid/Vitynote" target="_blank" rel="noopener noreferrer">Vitynote</a></li>
-            <li><a href="https://github.com/aazavid/stepic" target="_blank" rel="noopener noreferrer">Stepic web programming course work</a></li>
           </ul>
         </details>
       </section>
@@ -256,23 +240,23 @@
         <h2 class="section-title" id="expertise-title">Expertise</h2>
         <div class="expertise-grid">
           <div class="expertise-card">
-            <h3>Engineering</h3>
+            <h3>Embedded &amp; Systems Engineering</h3>
             <ul>
-              <li>C++ (embedded, backend, desktop)</li>
-              <li>Embedded / Linux, STM32, Arduino, ESP</li>
-              <li>Architecture and component design</li>
-              <li>Testing, CI/CD, automation</li>
+              <li>10+ years of professional C++ development</li>
+              <li>Embedded Linux, STM32, Arduino, ESP</li>
+              <li>Architecture, debugging, and cross-platform development</li>
+              <li>Automotive, device software, and OTA updates</li>
               <li>Python, Node.js, networking protocols</li>
             </ul>
           </div>
           <div class="expertise-card">
-            <h3>Leadership</h3>
+            <h3>Engineering Leadership</h3>
             <ul>
               <li>Engineering team leadership</li>
               <li>Hiring and onboarding</li>
               <li>Sprint planning and delivery coordination</li>
-              <li>Stakeholder communication and estimates</li>
-              <li>Process design for testing and release</li>
+              <li>Cross-team coordination and estimates</li>
+              <li>Test processes, releases, documentation, and knowledge sharing</li>
             </ul>
           </div>
           <div class="expertise-card">
@@ -282,7 +266,7 @@
               <li>Prioritization and iteration planning</li>
               <li>PRDs and user scenarios</li>
               <li>Prototyping and feedback loops</li>
-              <li>Shipping web products end to end</li>
+              <li>Architecture, implementation, testing, and deployment</li>
             </ul>
           </div>
         </div>
@@ -305,11 +289,11 @@
         <h2 class="section-title" id="selected-writing-title">Selected Writing</h2>
         <ul class="writing-list">
           <li>
-            <a href="https://habrahabr.ru/post/345766/" target="_blank" rel="noopener noreferrer">Segmentation Fault (Computer memory layout)</a>
+            <a href="https://habr.com/ru/articles/345766/" target="_blank" rel="noopener noreferrer">Segmentation Fault (Computer memory layout)</a>
             <span class="item-note">A technical note on process memory layout and segmentation faults.</span>
           </li>
           <li>
-            <a href="https://habrahabr.ru/post/316494/" target="_blank" rel="noopener noreferrer">The Six Minds of UX Design</a>
+            <a href="https://habr.com/ru/articles/316494/" target="_blank" rel="noopener noreferrer">The Six Minds of UX Design</a>
             <span class="item-note">A summary of a UX design framework from the six minds of experience.</span>
           </li>
         </ul>
@@ -321,22 +305,22 @@
           <summary>Additional background</summary>
           <h4 class="disclosure-heading">Certificates</h4>
           <ul class="compact-list">
-            <li><a href="http://www.intuit.ru/verifydiplomas/100902135" target="_blank" rel="noopener noreferrer">C++ programming for professionals</a></li>
+            <li>C++ programming for professionals</li>
             <li><a href="https://stepik.org/certificate/97172d52fdedb33ad82d33e66b2bc471b43e972e.pdf" target="_blank" rel="noopener noreferrer">Web technologies</a></li>
-            <li><a href="http://www.intuit.ru/verifydiplomas/101056820" target="_blank" rel="noopener noreferrer">Introduction to Mathematical Modeling</a></li>
-            <li><a href="http://www.intuit.ru/verifydiplomas/101033995" target="_blank" rel="noopener noreferrer">Basic Internet Protocols</a></li>
+            <li>Introduction to Mathematical Modeling</li>
+            <li>Basic Internet Protocols</li>
             <li><a href="https://stepik.org/certificate/237cad6652d96683ff301d74f52c6e45b9f11096.pdf" target="_blank" rel="noopener noreferrer">Introduction to databases</a></li>
-            <li><a href="http://www.intuit.ru/verifydiplomas/101016910" target="_blank" rel="noopener noreferrer">Wireless Wi-Fi networks</a></li>
-            <li><a href="https://geekbrains.ru/certificates/38472" target="_blank" rel="noopener noreferrer">Git. Fast start</a></li>
+            <li>Wireless Wi-Fi networks</li>
+            <li>Git. Fast start</li>
             <li>Professional development certificate, MAI program “Design of electrohydraulic servo systems”</li>
           </ul>
           <h4 class="disclosure-heading">Conferences</h4>
           <ul class="compact-list">
-            <li><a href="http://cpp-russia.ru/?p=1486" target="_blank" rel="noopener noreferrer">C++ User Group 2018, Nizhny Novgorod</a></li>
-            <li><a href="https://matlab.ru/news/konf2018" target="_blank" rel="noopener noreferrer">IV conference on technologies for complex technical systems (2018)</a></li>
-            <li><a href="http://cpp-russia.ru/?p=1436" target="_blank" rel="noopener noreferrer">C++ User Group 2017, Nizhny Novgorod</a></li>
-            <li><a href="http://www.expocentr.ru/ru/news/index.php?id4=9373" target="_blank" rel="noopener noreferrer">Communication 2017</a></li>
-            <li><a href="http://www.expocentr.ru/ru/news/archive/index.php?id4=9222" target="_blank" rel="noopener noreferrer">Photonics 2017</a></li>
+            <li>C++ User Group 2018, Nizhny Novgorod</li>
+            <li>IV conference on technologies for complex technical systems (2018)</li>
+            <li>C++ User Group 2017, Nizhny Novgorod</li>
+            <li><a href="https://www.expocentr.ru/ru/news/index.php?id4=9373" target="_blank" rel="noopener noreferrer">Communication 2017</a></li>
+            <li><a href="https://www.expocentr.ru/ru/news/archive/index.php?id4=9222" target="_blank" rel="noopener noreferrer">Photonics 2017</a></li>
           </ul>
         </details>
       </section>
@@ -367,31 +351,6 @@
     </a>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    <script>
-      (function () {
-        var button = document.getElementById('buttonUp');
-        if (!button) return;
-
-        function toggleVisible() {
-          if (window.scrollY > 200) {
-            button.classList.add('is-visible');
-          } else {
-            button.classList.remove('is-visible');
-          }
-        }
-
-        window.addEventListener('scroll', toggleVisible, { passive: true });
-        toggleVisible();
-
-        document.querySelectorAll('#navbarNav .nav-link').forEach(function (link) {
-          link.addEventListener('click', function () {
-            var nav = document.getElementById('navbarNav');
-            if (!nav || !nav.classList.contains('show') || !window.bootstrap) return;
-            var instance = bootstrap.Collapse.getInstance(nav);
-            if (instance) instance.hide();
-          });
-        });
-      })();
-    </script>
+    <script src="js/main.js"></script>
   </body>
 </html>
