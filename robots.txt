@@ -1,11 +1,3 @@
-User-agent: Googlebot
-Disallow: /articles/
-Allow: /articles/engineering.html
-
-User-agent: Yandex
-Disallow: /articles/
-Allow: /articles/engineering.html
-
 User-agent: *
 Allow: /
 

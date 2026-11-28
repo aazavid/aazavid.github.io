@@ -6,16 +6,17 @@
   --color-bg: #f8fafc;
   --color-surface: #ffffff;
   --color-text: #1e293b;
-  --color-text-muted: #64748b;
+  --color-text-muted: #5b6b80;
   --color-border: #e2e8f0;
   --color-nav-bg: #2563eb;
-  --color-nav-text: #dbeafe;
+  --color-nav-text: #ffffff;
   --color-nav-text-active: #ffffff;
   --color-accent: #2563eb;
   --color-link: #2563eb;
   --color-link-hover: #1d4ed8;
   --color-footer-bg: #f1f5f9;
-  --color-focus-ring: rgba(37, 99, 235, 0.45);
+  --color-focus-ring: #2563eb;
+  --color-on-accent: #ffffff;
 
   --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-size-base: 1.0625rem;
@@ -54,7 +55,8 @@
     --color-link: #60a5fa;
     --color-link-hover: #93c5fd;
     --color-footer-bg: #1e293b;
-    --color-focus-ring: rgba(96, 165, 250, 0.45);
+    --color-focus-ring: #60a5fa;
+    --color-on-accent: #0f172a;
     --button-up-bg: var(--color-surface);
     --button-up-color: var(--color-accent);
     --button-up-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
@@ -76,7 +78,9 @@ html {
     scroll-behavior: auto;
   }
 
-  .button-up {
+  .button-up,
+  .btn-primary-cta,
+  .btn-secondary-cta {
     transition: none !important;
   }
 }
@@ -95,7 +99,7 @@ body {
   color: var(--color-text);
   background-color: var(--color-bg);
   padding-top: 56px;
-  overflow-x: hidden;
+  overflow-wrap: anywhere;
 }
 
 .container {
@@ -150,13 +154,13 @@ summary:focus-visible {
   z-index: 1100;
   padding: var(--space-sm) var(--space-md);
   background: var(--color-accent);
-  color: #fff;
+  color: var(--color-on-accent);
   border-radius: var(--radius);
 }
 
 .skip-link:focus {
   top: var(--space-md);
-  color: #fff;
+  color: var(--color-on-accent);
   text-decoration: none;
 }
 
@@ -185,6 +189,11 @@ summary:focus-visible {
   filter: brightness(0) invert(1);
 }
 
+.site-nav a:focus-visible,
+.site-nav button:focus-visible {
+  outline-color: #fff;
+}
+
 .site-nav .lang-switch {
   display: inline-flex;
   align-items: center;
@@ -193,7 +202,7 @@ summary:focus-visible {
   padding: 0.2rem;
   border: 1px solid rgba(255, 255, 255, 0.55);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
+  background: transparent;
 }
 
 .site-nav .lang-option {
@@ -201,14 +210,15 @@ summary:focus-visible {
   align-items: center;
   justify-content: center;
   min-width: 2.4rem;
+  min-height: 1.75rem;
   padding: 0.3rem 0.65rem;
   border-radius: 999px;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   line-height: 1;
   text-decoration: none !important;
-  color: rgba(255, 255, 255, 0.85) !important;
+  color: #fff !important;
 }
 
 .site-nav .lang-option.is-active {
@@ -219,7 +229,7 @@ summary:focus-visible {
 .site-nav a.lang-option:not(.is-active):hover,
 .site-nav a.lang-option:not(.is-active):focus-visible {
   color: #fff !important;
-  background: rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.12);
 }
 
 @media (max-width: 991.98px) {
@@ -238,7 +248,6 @@ summary:focus-visible {
 
 .section {
   margin-top: var(--space-3xl);
-  scroll-margin-top: 4.75rem;
 }
 
 .section-last {
@@ -265,7 +274,6 @@ summary:focus-visible {
   display: grid;
   gap: var(--space-2xl);
   align-items: center;
-  scroll-margin-top: 4.75rem;
 }
 
 @media (min-width: 900px) {
@@ -368,14 +376,14 @@ summary:focus-visible {
 }
 
 .btn-primary-cta {
-  color: #fff !important;
+  color: var(--color-on-accent) !important;
   background: var(--color-accent);
   border: 1px solid var(--color-accent);
 }
 
 .btn-primary-cta:hover,
 .btn-primary-cta:focus-visible {
-  color: #fff !important;
+  color: var(--color-on-accent) !important;
   background: var(--color-link-hover);
   border-color: var(--color-link-hover);
 }
@@ -434,7 +442,7 @@ summary:focus-visible {
 .tag {
   display: inline-block;
   padding: 0.2rem 0.65rem;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   color: var(--color-text-muted);
   background: var(--color-bg);
   border: 1px solid var(--color-border);
@@ -593,6 +601,12 @@ summary:focus-visible {
   margin-bottom: var(--space-sm);
 }
 
+#open-source > a,
+.compact-list a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .personal-copy {
   max-width: var(--measure);
   margin-bottom: var(--space-xl);
@@ -660,7 +674,7 @@ summary:focus-visible {
 .button-up:hover {
   opacity: 1;
   background: var(--color-accent);
-  color: #fff;
+  color: var(--color-on-accent);
   border-color: var(--color-accent);
   text-decoration: none;
 }
